@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 12 Computer Science</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <h1>Enter any text<br>We will find how many vowels are there:</h1>
+
+    <textarea id="word" placeholder="Type your text here............"></textarea>
+
+    <br>
+    <button onclick="checkVowels()">Click to Check</button>
+
+    <p id="result"></p>
+    <h1 id="message1"></h1>
+
+    <!-- Correct div for Yes/No -->
+    <div id="continueButtons" style="display:none;">
+        <button onclick="resetInput()">Yes</button>
+        <button onclick="noContinue()">No</button>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

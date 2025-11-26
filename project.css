@@ -1,0 +1,37 @@
+.project-box {
+    width: 80%;
+    max-width: 500px;
+    background: white;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.project-box h2 {
+    margin-bottom: 10px;
+}
+
+.project-box p {
+    font-size: 16px;
+    color: #444;
+}
+
+/* Try Here Button */
+.try-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #ff6600;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.try-btn:hover {
+    background: #cc5200;
+    transform: scale(1.05);
+}
